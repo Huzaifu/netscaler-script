@@ -1,0 +1,23 @@
+﻿{
+    "appliances":  [
+                       "10.9.210.114"
+                   ],
+    "username":  "nsroot",
+    "protocol":  "auto",
+    "cleanup_folders":  [
+                            "/var/nsinstall"
+                        ],
+    "keep_running_build":  false,
+    "clean_logs":  true,
+    "replace_backup":  true,
+    "backup_level":  "full",
+    "keep_builds":  [
+
+                    ],
+    "always_keep":  [
+                        "adc.version",
+                        "installns_state*"
+                    ],
+    "minimum_var_mb":  7168,
+    "minimum_flash_mb":  200
+}
